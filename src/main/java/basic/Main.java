@@ -1,3 +1,5 @@
+package basic;
+
 public class Main {
 
     static void main() {
