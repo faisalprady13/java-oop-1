@@ -1,7 +1,7 @@
 package oop5.arraylist;
 
 public class Course {
-    
+
     private String courseName;
     private String lecturer;
     private int room;
@@ -37,5 +37,8 @@ public class Course {
         this.room = room;
     }
 
-
+    @Override
+    public String toString() {
+        return String.format("%s by %s in room %d", this.getCourseName(), this.getLecturer(), this.getRoom());
+    }
 }

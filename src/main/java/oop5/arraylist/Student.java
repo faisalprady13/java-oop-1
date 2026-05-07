@@ -46,7 +46,7 @@ public class Student {
     public List<Course> getCourses() {
         return courses;
     }
-    
+
     public void addCourses(Course course) {
         courses.add(course);
     }
@@ -59,4 +59,5 @@ public class Student {
             System.out.println("student not found");
         }
     }
+
 }
