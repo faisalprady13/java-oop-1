@@ -1,4 +1,4 @@
-package inheritance;
+package oop2.inheritance;
 
 public class Main {
 

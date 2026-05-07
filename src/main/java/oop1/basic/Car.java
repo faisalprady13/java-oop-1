@@ -1,4 +1,4 @@
-package basic;
+package oop1.basic;
 
 public class Car {
     private String brand;
